@@ -18,7 +18,7 @@ Gemtek / Q Fiber **W1701K**：Airoha AN7581，双 2.5GbE，512 MiB SPI-NAND。
 - `/upload/uboot` 在线刷写 chainloader，非法镜像被 magic 校验拒绝且不擦写 flash；
 - U-Boot 命令行、UBI 卷、环境变量 `saveenv` 均可用。
 
-以上为 **v5** 真机全功能实测结果（静态页/API、备份、刷 U-Boot、非法镜像、
+以上为 **261129** 真机全功能实测结果（静态页/API、备份、刷 U-Boot、非法镜像、
 非法 layout、状态机恢复、U-Boot 命令行全部通过，未发现新 bug）。
 
 ## 下载（release `w1701k_261129`）
