@@ -58,4 +58,4 @@ sha256sum -c SHA256SUMS
 ## 源码与上游
 
 - 完整源码与移植说明：`tenderness030/http-uboot-w1701k`
-- 上游（XR1710G）：`YYH2913/http-uboot`，本项目只维护自己的 fork，不向上游提交
+- 上游（XR1710G）：`YYH2913/http-uboot`
