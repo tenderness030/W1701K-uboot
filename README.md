@@ -26,13 +26,11 @@ Release 页面：https://github.com/tenderness030/http-uboot-w1701k/releases/tag
 | --- | --- |
 | `SHA256SUMS` | 校验清单 |
 | `w1701k-chainloader-slot.bin` | 写入 `0x600000` chainloader 分区的完整 slot（uImage shim + FIT） |
-| `w1701k-chainloader.itb` | 裸 FIT 镜像 |
 
 直链：
 
 - https://github.com/tenderness030/http-uboot-w1701k/releases/download/w1701k_261201/SHA256SUMS
 - https://github.com/tenderness030/http-uboot-w1701k/releases/download/w1701k_261201/w1701k-chainloader-slot.bin
-- https://github.com/tenderness030/http-uboot-w1701k/releases/download/w1701k_261201/w1701k-chainloader.itb
 
 下载后校验：`sha256sum -c SHA256SUMS`
 
