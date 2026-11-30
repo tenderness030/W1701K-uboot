@@ -14,6 +14,10 @@ Gemtek / Q Fiber **W1701K**：Airoha AN7581，双 2.5GbE，512 MiB SPI-NAND。�
 - `/upload/uboot` 在线刷写 chainloader，非法镜像 magic 校验拒绝且不擦写 flash；
 - U-Boot 命令行、`mtd`/`ubi` 卷操作、环境变量 `saveenv` 可用。
 
+## 实测验证
+
+真机全功能实测：静态页/API、整片与分区备份、`/upload/uboot` 刷写、非法镜像与非法 layout 拒绝、连续错配后状态机恢复、U-Boot 命令行均通过；Linux 正常启动到 `VFS: Mounted root`（`br-lan 192.168.6.1/24`）。详细结果见 fork 仓库 README。
+
 ## 下载（release `w1701k_261201`）
 
 Release 页面：https://github.com/tenderness030/http-uboot-w1701k/releases/tag/w1701k_261201
