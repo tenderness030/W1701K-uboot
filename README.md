@@ -1,6 +1,6 @@
 # AN7581 HTTP Recovery U-Boot
 
-> 项目索引页：源码、CI、Release 与固件都在 [`tenderness030/http-uboot-w1701k`](https://github.com/tenderness030/http-uboot-w1701k)（[`YYH2913/http-uboot`](https://github.com/YYH2913/http-uboot) 的 AN7581 板级移植 fork）。单一源码树同时支持 W1701K 与 W1700K，这里只提供入口与下载直链。
+> 项目索引页：源码、CI、Release 与固件都在 [`tenderness030/http-uboot-w1701k`](https://github.com/tenderness030/http-uboot-w1701k)（[`YYH2913/http-uboot`](https://github.com/YYH2913/http-uboot) 的 AN7581 板级移植 fork）。单一源码树同时支持 W1701K 与 W1700K，这里只提供入口与基础说明。
 
 ## 适用设备
 
@@ -19,7 +19,7 @@
 - `/upload/uboot` 在线刷写 chainloader；
 - U-Boot 命令行、`mtd`/`ubi` 卷操作、环境变量 `saveenv` 可用。
 
-> Web 恢复能力沿用上游 http-uboot，本 fork 只做板级移植。上游原生功能详见[上游仓库](https://github.com/YYH2913/http-uboot)。
+> Web 恢复能力沿用上游 http-uboot，本 fork 只做板级移植。原生功能详见[上游仓库](https://github.com/YYH2913/http-uboot)。
 
 ## 实测验证
 
