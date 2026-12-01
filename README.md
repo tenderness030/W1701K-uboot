@@ -25,23 +25,14 @@
 
 W1701K 真机全功能实测：静态页/API、整片与分区备份、`/upload/uboot` 刷写、U-Boot 命令行均通过；Linux 正常启动到 `VFS: Mounted root`（`br-lan 192.168.6.1/24`）。**W1700K 无真机实测**。详细结果见源码仓库 README。
 
-## 发布版本
-
-| 版本 | 板卡 | 状态 |
-| --- | --- | --- |
-| `w1701k_261202` | W1701K | 可用 |
-| `w1700k_261202` | W1700K | 无实机测试 |
-
-历史版本：`w1701k_261201`（12.01 修复版）、`w1701k_261129`（初版）。所有版本均在 [Releases](https://github.com/tenderness030/http-uboot-w1701k/releases) 页。
-
 ## 下载
 
 Release 页面：https://github.com/tenderness030/http-uboot-w1701k/releases
 
 | 文件 | 说明 | 状态 |
 | --- | --- | --- |
-| `w1701k-chainloader-slot.bin` | W1701K 写入 `0x600000` 的完整 slot | 真机实测 |
-| `w1700k-chainloader-slot.bin` | W1700K 写入 `0x600000` 的完整 slot | **未实机测试** |
+| `w1701k-chainloader-slot.bin` | W1701K 写入 `0x600000` 的完整 slot | 真机实测可用 |
+| `w1700k-chainloader-slot.bin` | W1700K 写入 `0x600000` 的完整 slot | **无实机测试** |
 | `SHA256SUMS` | 两板镜像校验清单 | — |
 
 下载后校验：`sha256sum -c SHA256SUMS`
@@ -54,7 +45,7 @@ Release 页面：https://github.com/tenderness030/http-uboot-w1701k/releases
 
 **HTTP 恢复页**：进入 HTTP 恢复态后访问 `http://192.168.255.1`，上传对应板的 slot 即完成刷写。
 
-> ⚠️ **原厂系统默认 `bootflag=1`，开机直接进入系统、跳过了 U-Boot chainloader 引导**，需先按上方「刷写准备」设置好引导环境变量。
+> ⚠️ **原厂系统默认 `bootflag=1`，开机直接进入系统、跳过了 U-Boot chainloader 引导**，需先配置引导环境变量。
 
 ## 已知限制
 
