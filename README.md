@@ -7,7 +7,7 @@
 | 板卡 | 端口配置 | 状态 |
 | --- | --- | --- |
 | Gemtek / Q Fiber **W1701K** | Airoha AN7581，双 2.5G LAN 口，512 MiB SPI-NAND | 真机实测通过 |
-| Gemtek / Q Fiber **W1700K** | Airoha AN7581，双 10G（1 WAN + 1 LAN）+ 双千兆（均 LAN），512 MiB SPI-NAND | **初版 · 未经实机测试** |
+| Gemtek / Q Fiber **W1700K** | Airoha AN7581，双 10G（1 WAN + 1 LAN）+ 双千兆（均 LAN），512 MiB SPI-NAND | **无实机测试** |
 
 两者与 XR1710G 的 UBI 分区布局一致。
 
