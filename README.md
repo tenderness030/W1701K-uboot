@@ -52,7 +52,7 @@ Release 页面：https://github.com/tenderness030/http-uboot-w1701k/releases
 
 **命令行刷写**：在一级 U-Boot `ECNT>` 下，串口用 `loadx`（XMODEM）或网络用 TFTPD 把对应板的 slot 载入 RAM，再写入 `0x600000` 并重启。
 
-**HTTP 恢复页**：进入恢复态后访问 `http://192.168.255.1`，`POST /upload/uboot` 上传对应板的 slot，自动写入 `0x600000` 并重启。
+**HTTP 恢复页**：进入 HTTP 恢复态后访问 `http://192.168.255.1`，上传对应板的 slot 即完成刷写。
 
 > ⚠️ **原厂系统默认 `bootflag=1`，开机直接进入系统、跳过了 U-Boot chainloader 引导**，需先按上方「刷写准备」设置好引导环境变量。
 
